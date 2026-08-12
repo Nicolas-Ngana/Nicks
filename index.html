@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Centre de formation en informatique à Moundou - Nicolas NGANA">
+<title>Informatique au cœur du monde | Moundou</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo-placeholder">NG</div>
+      <div><strong>INFORMATIQUE</strong><span>AU CŒUR DU MONDE</span></div>
+    </div>
+    <button class="menu" aria-label="Ouvrir le menu">☰</button>
+    <nav id="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#formations">Formations</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="container hero-content">
+    <div>
+      <p class="eyebrow">FORMATION • INNOVATION • AUTONOMIE</p>
+      <h1>Un jeune, une ou plusieurs formations.</h1>
+      <p class="lead">Développez vos compétences numériques et préparez votre avenir professionnel avec des formations pratiques et accessibles à Moundou.</p>
+      <div class="actions">
+        <a class="btn primary" href="#formations">Découvrir les formations</a>
+        <a class="btn secondary" href="#contact">Nous contacter</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="computer">💻</div>
+      <h3>Informatique pour tous</h3>
+      <p>Des compétences utiles pour les études, l'emploi et l'entrepreneuriat.</p>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" class="section">
+  <div class="container two-col">
+    <div>
+      <p class="eyebrow">À PROPOS</p>
+      <h2>Apprendre aujourd'hui, construire demain.</h2>
+      <p>Notre objectif est de rendre l'informatique plus accessible aux jeunes, aux étudiants, aux professionnels et à toute personne souhaitant renforcer ses compétences numériques.</p>
+      <p>Nous privilégions une approche simple, pratique et orientée vers les besoins réels du monde professionnel.</p>
+    </div>
+    <div class="info-box">
+      <h3>Notre vision</h3>
+      <p>Faire de la compétence numérique un véritable levier d'autonomie, d'emploi et de développement local.</p>
+      <ul>
+        <li>Formation pratique</li>
+        <li>Accompagnement personnalisé</li>
+        <li>Culture numérique</li>
+        <li>Orientation professionnelle</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="formations" class="section light">
+  <div class="container">
+    <p class="eyebrow">NOS FORMATIONS</p>
+    <h2>Des compétences pour votre avenir</h2>
+    <div class="cards">
+      <article class="card"><span>01</span><h3>Microsoft Word</h3><p>Création et mise en forme de documents, rapports, CV et travaux professionnels.</p></article>
+      <article class="card"><span>02</span><h3>Microsoft Excel</h3><p>Tableaux, formules, fonctions, graphiques et gestion des données.</p></article>
+      <article class="card"><span>03</span><h3>Informatique générale</h3><p>Initiation à l'utilisation de l'ordinateur, fichiers, Internet et outils numériques.</p></article>
+      <article class="card"><span>04</span><h3>Réseaux informatiques</h3><p>Bases des réseaux, équipements, adressage et notions de maintenance.</p></article>
+      <article class="card"><span>05</span><h3>Outils numériques</h3><p>Internet, messagerie, stockage cloud et outils collaboratifs.</p></article>
+      <article class="card"><span>06</span><h3>Accompagnement</h3><p>Conseils et orientation pour développer un projet numérique ou professionnel.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <p class="eyebrow">NOS SERVICES</p>
+    <h2>Plus qu'une formation</h2>
+    <div class="services">
+      <div><b>🎓</b><h3>Formation</h3><p>Des apprentissages adaptés au niveau de chaque participant.</p></div>
+      <div><b>🧭</b><h3>Orientation</h3><p>Un accompagnement pour mieux choisir son parcours numérique.</p></div>
+      <div><b>💼</b><h3>Insertion</h3><p>Des compétences directement utiles dans le monde professionnel.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">CONTACT</p>
+      <h2>Construisons vos compétences.</h2>
+      <p>Pour toute information sur les formations, les inscriptions ou les prestations, contactez-nous.</p>
+      <p><strong>📍 Localisation :</strong> Moundou, Tchad</p>
+      <p><strong>👤 Responsable :</strong> Nicolas NGANA</p>
+    </div>
+    <form onsubmit="sendMessage(event)">
+      <input id="name" required placeholder="Votre nom">
+      <input id="phone" required placeholder="Téléphone">
+      <textarea id="message" required placeholder="Votre message"></textarea>
+      <button class="btn primary" type="submit">Envoyer la demande</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer">
+    <p>© 2026 Informatique au cœur du monde — Moundou, Tchad</p>
+    <p>Nicolas NGANA</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
